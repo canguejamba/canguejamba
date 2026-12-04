@@ -11,7 +11,7 @@ I build assistants that answer customers from a business's own documents, workfl
 **Languages:** Italian, English (working level), Spanish.
 
 - Website: [volanistudio.com](https://volanistudio.com)
-- LinkedIn: [c-ganda](https://www.linkedin.com/in/c-ganda/)
+- LinkedIn: [canguejamba](https://www.linkedin.com/in/canguejamba/)
 
 
 
