@@ -1,19 +1,13 @@
-# Cangue Jamba Ganda
+# Cangue Jamba
 
-AI and automation for small businesses. Founder of [Volani Studio](https://volanistudio.com). Java developer since 2017.
+Founder of [Volani Studio](https://volanistudio.com/en/). Technical and AI consulting for small businesses and independent professionals.
 
-I build assistants that answer customers from a business's own documents, workflows that read invoices and emails and move the data into spreadsheets or management tools, and integrations between tools that don't talk to each other.
+I remove manual steps across enquiries, emails and documents, and fix or build the website around that.
 
-**Background:** about 9 years of back-end work in software and consulting companies: Java, Spring Boot, microservices, Kafka, RabbitMQ, AWS, Docker, Kubernetes.
+Software developer since 2017.
 
-**Tools I use for automation:** n8n, Make, Zapier, JavaScript, Python.
-
-**Languages:** Italian, English (working level), Spanish.
-
-- Website: [volanistudio.com](https://volanistudio.com)
+- Interactive demos: [volanistudio.com/en/demos](https://volanistudio.com/en/demos/)
 - LinkedIn: [canguejamba](https://www.linkedin.com/in/canguejamba/)
-
-
 
 
 
